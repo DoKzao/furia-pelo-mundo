@@ -1,0 +1,43 @@
+/* Overlay de transmissão: 1920x1080, fundo transparente (fonte de navegador no vMix/OBS). */
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: transparent; color: var(--text); font-family: var(--font-text); }
+.display { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; line-height: .95; }
+.stage { position: relative; width: 1920px; height: 1080px; }
+.br { position: absolute; top: 40px; width: 1000px; height: 1000px; }
+.stage.lado-dir .br { left: 80px; }
+.stage.lado-esq .br { right: 80px; }
+.br path { fill: color-mix(in srgb, var(--bg) 60%, transparent); stroke: color-mix(in srgb, var(--accent) 55%, transparent); stroke-width: 1.2; stroke-linejoin: round; }
+.dot { fill: var(--accent); stroke: var(--bg); stroke-width: 2; filter: drop-shadow(0 0 10px color-mix(in srgb, var(--accent) 80%, transparent)); }
+.dot.live { animation: glow 1.6s ease-in-out infinite; }
+@keyframes glow { 50% { filter: drop-shadow(0 0 22px rgba(255, 107, 94, .95)); } }
+.panel { position: absolute; top: 80px; bottom: 80px; width: 640px; padding: 40px 44px; box-sizing: border-box;
+  background: color-mix(in srgb, var(--bg) 86%, transparent); border-top: 6px solid var(--accent); display: flex; flex-direction: column; gap: 22px; }
+.stage.lado-dir .panel { right: 80px; }
+.stage.lado-esq .panel { left: 80px; }
+.brand { font-size: 40px; }
+.small { font-size: 22px; color: var(--text-dim); }
+.m-name { font-size: 46px; margin: 6px 0; }
+.nums { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.nums b { display: block; font-size: 120px; font-variant-numeric: tabular-nums; }
+.nums span { font-size: 24px; text-transform: uppercase; letter-spacing: .06em; }
+h2 { font-size: 34px; margin: 10px 0 0; border-top: 2px solid color-mix(in srgb, var(--accent) 40%, transparent); padding-top: 18px; }
+ol { margin: 0; padding: 0; list-style: none; counter-reset: c; }
+ol li { counter-increment: c; display: flex; justify-content: space-between; align-items: baseline; font-size: 32px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+ol li::before { content: counter(c); font-family: var(--font-display); font-weight: 800; width: 44px; }
+ol li span { flex: 1; }
+ol li b { font-family: var(--font-display); font-size: 40px; font-variant-numeric: tabular-nums; }
+.live-tag { background: var(--live); color: var(--live-ink); padding: 2px 10px; font-weight: 800; }
+@media (prefers-reduced-motion: reduce) { .dot.live { animation: none; } }
+/* Lote 4A: tema da frente e QR de /perto */
+.panel { border-top-color: var(--accent); }
+.dot { fill: var(--marker); }
+.qr-box { margin-top: auto; display: grid; grid-template-columns: 200px 1fr; grid-template-rows: auto auto; column-gap: 24px; align-items: center; }
+.qr-img { grid-row: span 2; background: #fff; padding: 8px; line-height: 0; }
+.qr-img svg { width: 184px; height: 184px; }
+.qr-call { font-size: 40px; }
+.stage.with-qr .panel { top: 40px; bottom: 40px; padding: 30px 44px; gap: 12px; }
+.stage.with-qr .nums b { font-size: 84px; }
+.stage.with-qr h2 { margin-top: 4px; padding-top: 12px; }
+.qr-box { flex: none; }
+#qr-url { overflow-wrap: anywhere; }
+.stage.with-qr ol li { font-size: 26px; padding: 4px 0; }
+.nums b, ol li b { color: var(--accent); }

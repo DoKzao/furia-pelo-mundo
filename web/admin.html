@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-tpl="Admin · {produto}">Admin</title>
+<link rel="stylesheet" href="/vendor/fonts/fonts.css">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="admin">
+<header class="top">
+  <a class="home" href="/"><span class="logo"><img src="/assets/furia-lockup.png" alt="FURIA"></span><span class="display" data-tpl="{produto} · Admin"></span></a>
+  <button class="btn ghost" id="logout" type="button" hidden>Sair</button>
+</header>
+<main class="page" style="max-width:1100px">
+  <form id="login" class="card stack" hidden style="max-width:420px">
+    <h1>Entrar</h1>
+    <label>Senha<input type="password" name="password" required autocomplete="current-password"></label>
+    <button class="btn primary" type="submit">Entrar</button>
+    <p class="err" role="alert" hidden></p>
+  </form>
+
+  <div id="app" hidden>
+    <div class="tabs" role="tablist">
+      <button class="btn ghost" role="tab" data-tab="saude">Saúde</button>
+      <button class="btn ghost" role="tab" data-tab="fila">Fila</button>
+      <button class="btn ghost" role="tab" data-tab="locais" data-tpl="{unidades}"></button>
+      <button class="btn ghost" role="tab" data-tab="torcidas" data-t="coletivos"></button>
+      <button class="btn ghost" role="tab" data-tab="grupos">Grupos</button>
+      <button class="btn ghost" role="tab" data-tab="apoios">Apoios</button>
+      <button class="btn ghost" role="tab" data-tab="indicacoes">Indicações</button>
+      <button class="btn ghost" role="tab" data-tab="atendimento">Atendimento</button>
+      <button class="btn ghost" role="tab" data-tab="torcedores">Torcedores</button>
+      <button class="btn ghost" role="tab" data-tab="jogos">Jogos</button>
+      <button class="btn ghost" role="tab" data-tab="sinais">Sinais</button>
+      <button class="btn ghost" role="tab" data-tab="fotos">Fotos</button>
+      <button class="btn ghost" role="tab" data-tab="inicio">Página inicial</button>
+      <button class="btn ghost" role="tab" data-tab="caravanas">Caravanas</button>
+      <button class="btn ghost" role="tab" data-tab="forum" data-t="forum"></button>
+      <button class="btn ghost" role="tab" data-tab="transmissao">Transmissão</button>
+      <button class="btn ghost" role="tab" data-tab="pontos">Pontos</button>
+      <button class="btn ghost" role="tab" data-tab="temporadas">Temporadas</button>
+      <button class="btn ghost" role="tab" data-tab="sorteios">Sorteios</button>
+      <button class="btn ghost" role="tab" data-tab="premios">Prêmios e telão</button>
+      <button class="btn ghost" role="tab" data-tab="conversao">Conversão</button>
+      <button class="btn ghost" role="tab" data-tab="cards">Cards</button>
+      <button class="btn ghost" role="tab" data-tab="numeros">Números</button>
+      <button class="btn ghost" role="tab" data-tab="exportar">Exportar</button>
+      <button class="btn ghost" role="tab" data-tab="log">Log</button>
+    </div>
+    <p class="err" id="msg" role="alert" hidden></p>
+    <section id="view" aria-live="polite"></section>
+  </div>
+</main>
+<script src="/vendor/qr/qr.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

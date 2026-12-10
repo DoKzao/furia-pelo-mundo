@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0A0A0B">
+<title data-tpl="Cadastrar {unidade} · {produto}">FURIA</title>
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/vendor/fonts/fonts.css">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/"><span class="logo"><img src="/assets/furia-lockup.png" alt="FURIA"></span><span class="display" data-t="produto"></span></a>
+</header>
+<main class="page">
+  <h1 data-tpl="Cadastrar {unidade}"></h1>
+  <div class="steps" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
+  <p class="dim small" id="step-label" aria-live="polite">Passo 1 de 3 · Onde fica?</p>
+
+  <form id="f" class="stack" novalidate>
+    <fieldset class="stack" data-step="1">
+      <legend>Onde fica?</legend>
+      <label>Endereço<input name="address" required maxlength="200" autocomplete="street-address" placeholder="Rua, número e bairro"></label>
+      <div class="row" style="flex-wrap:nowrap">
+        <label style="flex:1">Cidade<input name="city" required></label>
+        <label style="width:6.5rem">UF<select name="uf" id="uf"></select></label>
+      </div>
+      <div id="pinmap" class="pinmap-big" aria-label="Mapa para posicionar o pino"></div>
+      <p class="small dim" id="pin-help">Escolha a cidade: o pino cai no centro dela. Depois arraste (ou toque no mapa) até a porta do local.</p>
+      <p class="small dim" id="coords"></p>
+    </fieldset>
+
+    <fieldset class="stack" data-step="2" hidden>
+      <legend>Como é o lugar?</legend>
+      <label>Nome do local<input name="name" required maxlength="120"></label>
+      <fieldset class="stack"><legend>Tipo</legend><div class="type-cards" id="types" role="radiogroup" aria-label="Tipo"></div></fieldset>
+      <fieldset class="stack"><legend>Quantas pessoas cabem?</legend>
+        <div class="choice" role="radiogroup" aria-label="Capacidade">
+          <label><input type="radio" name="capacity" value="30">Até 30</label>
+          <label><input type="radio" name="capacity" value="80">30 a 80</label>
+          <label><input type="radio" name="capacity" value="200">80 a 200</label>
+          <label><input type="radio" name="capacity" value="400">Mais de 200</label>
+        </div>
+      </fieldset>
+      <label>Foto (opcional, até 2 MB)<input name="photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
+      <p class="small dim">Foto boa: o salão ou o telão, de dia, sem rosto de cliente em destaque e sem logo de outra marca.</p>
+      <div id="fronts"></div>
+      <label class="check"><input type="checkbox" name="not_residence" required><span data-tx="not_residence"></span></label>
+      <details><summary>Mais detalhes (opcional)</summary><div class="stack">
+        <label>Observações<textarea name="notes" rows="3" maxlength="500"></textarea></label>
+        <div id="partner"></div>
+      </div></details>
+    </fieldset>
+
+    <fieldset class="stack" data-step="3" hidden>
+      <legend>Quem é você?</legend>
+      <p class="small dim">Esses dados não aparecem em público (só o primeiro nome).</p>
+      <label>Nome completo<input name="host_name" required maxlength="80" autocomplete="name"></label>
+      <label>WhatsApp<input name="host_whatsapp" required inputmode="tel" autocomplete="tel" placeholder="(11) 98765-4321"></label>
+      <label>E-mail (opcional)<input name="host_email" type="email" maxlength="120" autocomplete="email"></label>
+      <label class="check"><input type="checkbox" name="host_consent" required><span data-tx="host_consent"></span></label>
+      <label class="check"><input type="checkbox" name="host_contact"><span data-tx="host_contact_public"></span></label>
+    </fieldset>
+
+    <p class="err" role="alert" hidden></p>
+    <div class="row">
+      <button class="btn ghost" type="button" id="back" hidden>Voltar</button>
+      <button class="btn primary" type="submit" id="next">Continuar</button>
+    </div>
+  </form>
+  <div id="done" class="stack" hidden>
+    <p class="ok" role="status">Recebido! O local entrou como pendente.</p>
+    <h2>Assim vai aparecer no mapa</h2>
+    <div class="card pin-preview" id="preview"></div>
+    <h2>O que acontece agora</h2>
+    <ol class="stack small what-next">
+      <li>A organização revisa o cadastro.</li>
+      <li>Aprovado, você recebe pelo WhatsApp o link <span data-tpl="do {lider}"></span>.</li>
+      <li>No painel, confirme os próximos jogos que vai passar.</li>
+      <li>Com jogo confirmado, o local fica <b>Online</b> no mapa e a torcida pode marcar presença.</li>
+    </ol>
+    <a class="btn" href="/mapa">Voltar ao mapa</a>
+    <p class="small"><span data-tpl="Quer cadastrar a sua {coletivo}?"></span> <a href="/comunidades/criar">Criar minha comunidade</a></p>
+  </div>
+</main>
+<script src="/vendor/leaflet/leaflet.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/cadastrar.js"></script>
+</body>
+</html>

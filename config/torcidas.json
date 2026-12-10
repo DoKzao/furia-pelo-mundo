@@ -1,0 +1,59 @@
+{
+  "niveis": [
+    { "id": "n1", "nome": "Solo", "min": 0 },
+    { "id": "n2", "nome": "Lobby", "min": 2 },
+    { "id": "n3", "nome": "Mix", "min": 10 },
+    { "id": "n4", "nome": "Arquibancada", "min": 20 },
+    { "id": "n5", "nome": "Caldeirão", "min": 40 }
+  ],
+  "membro": { "participante": "Participante", "aspirante": "Aspirante", "efetivo": "Titular", "assiduo": "Raiz" },
+  "assiduo_checkins": 3,
+  "assiduo_dias": 90,
+  "capitao_a_cada": 20,
+  "comandante_conta_na_cota": false,
+  "organizada_min_efetivos": 100,
+  "organizada_min_capitaes": 2,
+  "discord_a_partir_de": "n4",
+  "braco_a_partir_de": "n4",
+  "tags_max": 3,
+  "eventos_min_membros": 5,
+  "eventos_max_futuros": 4,
+  "jornada": {
+    "grupo": { "nome": "Grupo cadastrado", "requisito": "Cadastro enviado e aprovado pela organização", "como": "Cadastre seu grupo e aguarde a revisão" },
+    "n1": { "como": "Divulgue a página da comunidade e chame a galera para entrar" },
+    "n2": { "como": "Convide pelo seu link e marquem a Toca oficial" },
+    "n3": { "como": "Façam check-in na Toca oficial nos jogos" },
+    "n4": { "como": "Mantenham a presença nos jogos e chamem mais gente" },
+    "n5": { "como": "Organizem caravanas e eventos para crescer" },
+    "organizada": { "como": "Com os requisitos cumpridos, a organização avalia o pedido" }
+  },
+  "beneficios": {
+    "grupo": [
+      { "texto": "Aparece no diretório e no mapa", "status": "ativo" },
+      { "texto": "Link do grupo na página da comunidade", "status": "ativo" }
+    ],
+    "n1": [],
+    "n2": [
+      { "texto": "Página da comunidade com membros", "status": "ativo" },
+      { "texto": "Criar eventos próprios para a torcida (a partir de 5 membros oficiais)", "status": "ativo" }
+    ],
+    "n3": [
+      { "texto": "Tags próprias", "status": "ativo" }
+    ],
+    "n4": [
+      { "texto": "Pedir canal no Discord da FURIA", "status": "ativo" },
+      { "texto": "Pedir para ser Sede de uma Torcida Organizada", "status": "ativo" }
+    ],
+    "n5": [
+      { "texto": "Destaque no diretório", "status": "em análise" },
+      { "texto": "Kit de bandeira e faixa", "status": "em análise" }
+    ],
+    "organizada": [
+      { "texto": "Página própria com redes, feitos, mural e avisos", "status": "ativo" },
+      { "texto": "Selo e filtro de Torcida Organizada", "status": "ativo" },
+      { "texto": "Várias sedes", "status": "ativo" },
+      { "texto": "Eventos abertos a outras torcidas", "status": "em análise" },
+      { "texto": "Contato direto com a organização", "status": "em análise" }
+    ]
+  }
+}

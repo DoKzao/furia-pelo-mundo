@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<meta name="robots" content="noindex">
+<title data-tpl="Overlay · {produto}">Overlay</title>
+<link rel="stylesheet" href="/vendor/fonts/fonts.css">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/overlay.css">
+</head>
+<body>
+<div class="stage" id="stage">
+  <svg id="br" class="br" viewBox="0 0 1000 1000" aria-hidden="true">
+    <g id="ufs"></g>
+    <g id="dots"></g>
+  </svg>
+  <aside class="panel">
+    <div class="brand display" data-t="produto"></div>
+    <div class="match">
+      <div class="small" id="m-champ"></div>
+      <div class="display m-name" id="m-name"></div>
+      <div class="small" id="m-status"></div>
+    </div>
+    <div class="nums">
+      <div><b class="display" id="n-conf">0</b><span>confirmados</span></div>
+      <div><b class="display" id="n-chk">0</b><span>check-ins</span></div>
+    </div>
+    <div class="small" id="n-venues"></div>
+    <h2 class="display">Top 5 cidades</h2>
+    <ol id="top"></ol>
+    <div class="qr-box" id="qr-box" hidden>
+      <div class="qr-img" id="qr-img"></div>
+      <div class="display qr-call">Ache o local mais perto</div>
+      <div class="small" id="qr-url"></div>
+    </div>
+  </aside>
+</div>
+<script src="/vendor/qr/qr.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/overlay.js"></script>
+</body>
+</html>

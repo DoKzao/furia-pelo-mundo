@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A0A0B">
+<title data-tpl="{produto}">FURIA</title>
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/vendor/markercluster/MarkerCluster.css">
+<link rel="stylesheet" href="/vendor/markercluster/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/vendor/fonts/fonts.css">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="map-page">
+<h1 class="sr-only" data-tpl="{produto}"></h1>
+<div id="map" role="region" aria-label="Mapa"></div>
+
+<header class="map-head">
+  <a class="brand" href="/"><span class="logo"><picture><source media="(min-width: 600px)" srcset="/assets/furia-lockup.png"><img class="icon" src="/assets/furia-icon.png" alt="FURIA"></picture></span><span class="brand-name" data-t="produto"></span></a>
+  <nav id="frente-tabs" aria-label="Frente"></nav>
+</header>
+<div class="empty-front" id="empty-front" hidden></div>
+
+<section class="bar" id="next" aria-label="Próximo jogo">
+  <div class="match" id="m-toggle" role="button" tabindex="0" aria-expanded="false" aria-controls="more">
+    <div class="m-line"><h2 class="display" id="m-name"></h2><div class="countdown" id="m-count" aria-label="Contagem regressiva"></div></div>
+    <div class="m-sub"><span id="m-date"></span><span class="tag accent" aria-live="polite"><b id="total">0</b>&nbsp;<span id="total-label">confirmados</span></span><span class="tag" id="filter-chip" hidden></span></div>
+  </div>
+  <div class="m-legend" id="legend" aria-label="Legenda"><span class="lg on"><span class="dot" aria-hidden="true"></span><span id="lg-on"></span></span><span class="lg off"><span class="dot" aria-hidden="true"></span><span id="lg-off"></span></span>
+    <button class="btn ghost chip" id="only-online" type="button" aria-pressed="false">Só Online</button></div>
+  <div class="actions">
+    <button class="btn primary" id="near" type="button"></button>
+    <button class="btn round" id="filters-open" type="button" aria-label="Filtros" aria-controls="filters-sheet"></button>
+    <button class="btn round" id="more-open" type="button" aria-label="Mais" aria-expanded="false" aria-controls="more"></button>
+  </div>
+  <div class="m-groups"><a class="btn ghost" id="m-groups" href="/grupos"></a></div>
+  <div class="more" id="more" hidden>
+    <p class="small dim" id="m-champ"></p>
+    <nav class="links" aria-label="Mais">
+      <a class="btn ghost" href="/cadastrar" id="add"></a>
+      <a class="btn ghost" href="/caravanas" id="l-caravanas"></a>
+      <a class="btn ghost" href="/ranking" id="l-ranking"></a>
+      <a class="btn ghost" href="/temporadas" id="l-temporadas"></a>
+      <a class="btn ghost" href="/perto" id="l-perto"></a>
+      <a class="btn ghost" href="/eventos" id="l-eventos"></a>
+      <a class="btn ghost" href="/apoiar" id="l-apoiar" data-apoiar></a>
+      <a class="btn ghost" href="/indicar-bar" id="l-indicar"></a>
+      <a class="btn ghost" href="/inicio" id="l-inicio"></a>
+      <a class="btn ghost" href="/ajuda?de=/mapa" id="l-ajuda"></a>
+      <button class="btn ghost" id="pins-toggle" type="button" aria-pressed="true"></button>
+      <button class="btn ghost" id="caravans-toggle" type="button" aria-pressed="false"></button>
+    </nav>
+  </div>
+</section>
+
+<section id="filters-sheet" class="sheet closed" role="dialog" aria-modal="false" aria-labelledby="filters-title">
+  <button class="btn close" type="button" aria-label="Fechar" id="filters-close"></button>
+  <h2 id="filters-title">Filtros</h2>
+  <div class="filters stack">
+    <label for="f-match">Jogo</label>
+    <select id="f-match"></select>
+    <p class="label" id="f-mod-label">Jogos</p>
+    <select id="f-mod" hidden aria-hidden="true" tabindex="-1"><option value="">Todas</option></select>
+    <div class="chip-row" id="f-mod-chips" role="group" aria-labelledby="f-mod-label"></div>
+  </div>
+</section>
+
+<section id="venue-sheet" class="sheet closed" role="dialog" aria-modal="false" aria-labelledby="v-name"></section>
+
+<script src="/vendor/leaflet/leaflet.js"></script>
+<script src="/vendor/markercluster/leaflet.markercluster.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/map.js"></script>
+</body>
+</html>

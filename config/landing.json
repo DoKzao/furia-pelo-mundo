@@ -1,0 +1,16 @@
+{
+  "_sobre": "Página de entrada (/). Mídia enviada pelo admin (aba Página inicial) vale primeiro; sem nada aqui nem no admin, a página usa o fundo da marca. Só foto e vídeo com autorização de imagem. Formato: video_topo {url, url_leve, poster, url_vertical, poster_vertical, legenda, credito}; fotos [{url, url_grande, legenda, credito}]; futebol: {video_topo, fotos}.",
+  "rodape": {
+    "comunidade": "https://comunidade.furia.gg",
+    "whatsapp_oficial": "",
+    "discord": ""
+  },
+  "_midia": "Vazio na versão pública. Coloque aqui (ou suba pelo admin) só mídia com autorização de imagem; arquivos em data/uploads/.",
+  "video_topo": null,
+  "fotos": [],
+  "futebol": {
+    "_sobre": "Lote 6G: mídia da página de entrada do futebol (FURIA Novorizontino). Vazio = topo com o fundo da marca. Nunca reaproveitar foto de CS aqui.",
+    "video_topo": null,
+    "fotos": []
+  }
+}

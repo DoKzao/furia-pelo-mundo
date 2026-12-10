@@ -1,0 +1,7 @@
+
+# nunca versionar
+*.sqlite*
+.env
+backups/
+data/
+node_modules/

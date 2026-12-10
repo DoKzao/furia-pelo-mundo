@@ -1,0 +1,17 @@
+{
+  "tags": [
+    { "id": "jogo", "label": "Jogo" },
+    { "id": "encontro", "label": "Encontro" },
+    { "id": "caravana", "label": "Caravana" },
+    { "id": "duvida", "label": "Dúvida" },
+    { "id": "ideia", "label": "Ideia" },
+    { "id": "resenha", "label": "Resenha" }
+  ],
+  "report_reasons": [
+    { "id": "spam", "label": "Spam ou propaganda" },
+    { "id": "ofensa", "label": "Ofensa ou ataque" },
+    { "id": "dado_pessoal", "label": "Expõe dado pessoal" },
+    { "id": "outro", "label": "Outro motivo" }
+  ],
+  "blocked_terms": []
+}

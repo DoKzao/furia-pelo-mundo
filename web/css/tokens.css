@@ -1,0 +1,68 @@
+/* Lote 5A: dois temas trocados pela frente ativa (html[data-frente]). Todo par texto/fundo abaixo passa AA (4,5:1). */
+:root {
+  --black: #000000;
+  --white: #FFFFFF;
+  /* e-sports (padrão): preto com ouro acobreado da camisa 26/27 */
+  --bg: #0A0A0B;
+  --surface: #17171A;
+  --surface-2: #222226;
+  --line: #34343A;
+  --text: #F5F1EA;
+  --text-dim: #B4AFA6;
+  --accent: #D7A76C;
+  --accent-2: #AB7F42;        /* borda e hover */
+  --accent-ink: #0A0A0B;      /* texto sobre o destaque: sempre escuro */
+  --accent-soft: color-mix(in srgb, var(--accent) 16%, transparent);
+  --live: #FF6B5E;            /* alerta / ao vivo (texto sobre ele é escuro) */
+  --live-ink: #0A0A0B;
+  --focus: var(--accent);
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-text: "Inter", system-ui, sans-serif;
+  --tap: 44px;
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-pill: 999px;
+  --radius: var(--r-sm);
+  --shadow: 0 8px 30px rgba(0, 0, 0, .45);
+  --sheet-shadow: var(--shadow);
+  /* listras diagonais sutis (as três listras da camisa), só gradiente */
+  --stripes: repeating-linear-gradient(-55deg, transparent 0 22px, color-mix(in srgb, var(--accent) 7%, transparent) 22px 30px);
+  /* nomes antigos, mantidos para quem ainda os usa */
+  --primary-bg: var(--accent);
+  --primary-ink: var(--accent-ink);
+  --marker: var(--accent);
+  --marker-ink: var(--accent-ink);
+  --map-filter: invert(1) hue-rotate(180deg) brightness(.8) contrast(.9) saturate(.25);
+}
+/* futebol (Novorizontino): preto quente com amarelo */
+html[data-frente="futebol"] {
+  --bg: #0F0F0F;
+  --surface: #1E1A18;
+  --surface-2: #2A2522;
+  --line: #3A342F;
+  --text: #FAFAF5;
+  --text-dim: #B9B4AA;
+  --accent: #FFD200;
+  --accent-2: #E0B800;
+  --accent-ink: #0F0F0F;
+  --map-filter: invert(1) hue-rotate(180deg) brightness(.8) contrast(.9) saturate(.2) sepia(.3);
+}
+/* Lote 6C: cor de cada jogo (faixa do mosaico e borda do chip). Só decoração: o texto fica sempre em --text sobre --surface.
+   Todos claros o bastante para 3:1 contra o fundo escuro (elemento gráfico). */
+:root {
+  --game-1: #D7A76C;  /* CS2 */
+  --game-2: #FF6B6B;  /* VALORANT */
+  --game-3: #5FB0FF;  /* League of Legends */
+  --game-4: #A8B4C4;  /* Rainbow Six */
+  --game-5: #4FD1C5;  /* Rocket League */
+  --game-6: #F2B84B;  /* PUBG */
+  --game-7: #F59E5B;  /* PUBG MOBILE */
+  --game-8: #B98CFF;  /* Fortnite */
+  --game-9: #E8735A;  /* CrossFire */
+  --game-10: #7DDC6F; /* Kings League */
+  --game-11: #FFD200; /* Futebol */
+  --game-12: #8C877F; /* vários jogos */
+  /* Lote 6C-2: comunidade de WhatsApp (selo e faixa próprios, diferentes do selo de grupo). Texto sobre o fundo escuro > 4.5:1. */
+  --community: #3DDC97;
+}

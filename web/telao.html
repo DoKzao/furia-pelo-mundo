@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title data-tpl="Telão · {produto}">Telão</title>
+<link rel="stylesheet" href="/vendor/fonts/fonts.css">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/telao.css">
+</head>
+<body class="tv-body">
+<div class="tv" id="tv" data-frame="fina">
+  <!-- A transmissão é a protagonista: a área dela não tem nada por cima (só a roleta na "Hora do sorteio" e o QR grande). -->
+  <section class="tv-stream" id="tv-stream" aria-label="Transmissão">
+    <div class="tv-frame-slot" id="tv-frame-slot"></div>
+    <div class="tv-wait" id="tv-wait" hidden>
+      <div class="tv-wait-main">
+        <img class="tv-wait-logo" src="/assets/furia-lockup.png" alt="FURIA">
+        <p class="tv-wait-kicker" id="tv-wait-kicker"></p>
+        <h1 class="display tv-wait-match" id="tv-wait-match"></h1>
+        <p class="display tv-wait-count" id="tv-wait-count"></p>
+      </div>
+      <div class="tv-wait-side">
+        <div class="tv-wait-qr" id="tv-wait-qr"></div>
+        <p class="display tv-wait-call" data-telao-tx="faca_checkin"></p>
+        <ol class="tv-wall" id="tv-wall"></ol>
+      </div>
+    </div>
+  </section>
+  <!-- Moldura: coluna da direita (QR, contador, local e jogo) e faixa de baixo (recados, reações, "Faltam X"). -->
+  <aside class="tv-col" id="tv-col">
+    <img class="tv-logo" src="/assets/furia-lockup.png" alt="FURIA">
+    <div class="tv-where"><b id="tv-venue"></b><span id="tv-match"></span><span class="display tv-score" id="tv-score"></span></div>
+    <div class="tv-qr" id="tv-qr" aria-label="QR do check-in presencial"></div>
+    <p class="tv-call display" data-telao-tx="faca_checkin"></p>
+    <div class="tv-count"><b class="display" id="tv-count">0</b><span id="tv-count-label">check-ins presenciais</span></div>
+  </aside>
+  <footer class="tv-bar" id="tv-bar">
+    <div class="tv-ticker" id="tv-ticker" aria-live="polite"></div>
+    <div class="tv-reactions" id="tv-reactions" aria-hidden="true"></div>
+    <div class="tv-faltam display" id="tv-faltam"></div>
+    <span class="tv-offline" id="tv-offline" hidden>reconectando…</span>
+  </footer>
+  <!-- Por cima de tudo, só quando o controle pede. -->
+  <div class="tv-bigqr" id="tv-bigqr" hidden><div class="tv-bigqr-img" id="tv-bigqr-img"></div><p class="display" data-telao-tx="faca_checkin"></p></div>
+  <div class="tv-raffle" id="tv-raffle" hidden data-phase="hype">
+    <aside class="tv-wheel-info">
+      <small>Hora do sorteio</small>
+      <strong class="display" id="tv-prize"></strong>
+      <span class="tv-sponsor" id="tv-sponsor"></span>
+      <span class="tv-wheel-n" id="tv-wheel-n"></span>
+    </aside>
+    <div class="tv-wheel-box" id="tv-wheel-box">
+      <canvas class="tv-wheel-canvas" id="tv-wheel" aria-hidden="true"></canvas>
+      <div class="tv-wheel-hub"><img src="/assets/furia-icon.png" alt="FURIA"></div>
+      <div class="tv-pointer" id="tv-pointer" aria-hidden="true"></div>
+      <div class="tv-countdown" id="tv-countdown"></div>
+    </div>
+    <aside class="tv-wheel-side"><div class="display tv-wheel-call" id="tv-wheel-call"></div></aside>
+    <div class="tv-celebrate" id="tv-celebrate"></div>
+  </div>
+  <div class="tv-msg" id="tv-msg" hidden></div>
+  <div class="tv-tools" id="tv-tools">
+    <button type="button" id="tv-sound" aria-pressed="true" title="Som da roleta">Som da roleta</button>
+    <button type="button" id="tv-fs" title="Tela cheia (tecla F)">Tela cheia</button>
+  </div>
+</div>
+<script src="/vendor/qr/qr.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/roleta.js"></script>
+<script src="/js/telao.js"></script>
+</body>
+</html>

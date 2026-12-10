@@ -1,0 +1,4 @@
+{
+  "_nota": "Lotação padrão de grupo novo quando a capacidade não vem preenchida (decisão do dono, 09/12/2026): CS2 lota em 500; os outros jogos na lotação máxima do WhatsApp. Lote 6C-2: comunidade de WhatsApp (vários grupos dentro) lota em 5000.",
+  "capacidade_padrao": { "cs2": 500, "outros": 1024, "comunidade": 5000 }
+}

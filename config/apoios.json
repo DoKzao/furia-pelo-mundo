@@ -1,0 +1,26 @@
+{
+  "categorias": [
+    { "id": "bar_restaurante", "nome": "Bar, restaurante ou lanchonete", "conferir_conflito": false },
+    { "id": "bebidas", "nome": "Bebidas", "conferir_conflito": true },
+    { "id": "alimentos_suplementos", "nome": "Alimentos e suplementos", "conferir_conflito": true },
+    { "id": "material_esportivo", "nome": "Material esportivo", "conferir_conflito": true },
+    { "id": "eletronicos", "nome": "Eletrônicos e informática", "conferir_conflito": true },
+    { "id": "games_lan", "nome": "Loja de games ou lan house", "conferir_conflito": false },
+    { "id": "moda", "nome": "Roupas e acessórios", "conferir_conflito": false },
+    { "id": "servicos", "nome": "Serviços", "conferir_conflito": false },
+    { "id": "eventos", "nome": "Espaço de eventos", "conferir_conflito": false },
+    { "id": "outro", "nome": "Outro", "conferir_conflito": false },
+    { "id": "apostas", "nome": "Apostas, cassino ou bets", "conferir_conflito": true }
+  ],
+  "formas": [
+    { "id": "desconto", "nome": "Desconto para a torcida" },
+    { "id": "espaco", "nome": "Espaço para assistir aos jogos" },
+    { "id": "brindes", "nome": "Brindes" },
+    { "id": "patrocinio", "nome": "Patrocínio" },
+    { "id": "outro", "nome": "Outro" }
+  ],
+  "por_ip_dia": 5,
+  "_nota_bloqueio": "Lote 6C-2: parceiro declarado (Toca e evento). Categoria com bloqueada=true ou nome com termo desta lista é recusado. 09/12/2026: o dono tirou a trava de apostas (lista vazia; categoria aceita e marcada para conferir conflito; tudo passa pela aprovação do admin).",
+  "parceiros_bloqueados": [],
+  "parceiros_bloqueio_msg": "Marcas de apostas não entram nas Tocas: o público começa nos 13 anos."
+}
